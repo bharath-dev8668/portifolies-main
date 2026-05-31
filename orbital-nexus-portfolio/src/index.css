@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  /* Orbital Nexus — Deep Space Environment */
+  --void: #080b14;
+  --void-surface: #0d1120;
+  --void-elevated: #111628;
+  
+  --text-primary: #e8eaf0;
+  --text-secondary: #7b8299;
+  --text-muted: #464d66;
+  
+  /* Spatial Accent — Soft Cyan / Indigo */
+  --nexus-cyan: #5ce0d8;
+  --nexus-indigo: #7b6cf6;
+  --nexus-purple: #a78bfa;
+  --nexus-glow: rgba(92, 224, 216, 0.08);
+  
+  --hud-border: rgba(92, 224, 216, 0.12);
+  --hud-surface: rgba(13, 17, 32, 0.6);
+  
+  /* Typography */
+  --font-primary: 'Space Grotesk', -apple-system, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: var(--void);
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+::selection {
+  background: var(--nexus-cyan);
+  color: var(--void);
+}
+
+/* ——— Deep Space Background ——— */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(123, 108, 246, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(92, 224, 216, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(167, 139, 250, 0.02) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ——— Typography System ——— */
+h1, h2, h3, h4 {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.orbital-display {
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  background: linear-gradient(135deg, var(--text-primary) 40%, var(--nexus-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--nexus-cyan);
+}
+
+.body-lg {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+.body-md {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+/* ——— Container ——— */
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 80px);
+  position: relative;
+  z-index: 1;
+}
+
+/* ——— Section System ——— */
+.nexus-section {
+  padding: 10vh 0;
+  position: relative;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.section-header::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--nexus-cyan);
+}
+
+.section-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, var(--hud-border), transparent);
+  margin-bottom: 64px;
+}
+
+/* ——— HUD Glass Panels ——— */
+.hud-panel {
+  background: var(--hud-surface);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--hud-border);
+  border-radius: 16px;
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hud-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--nexus-cyan), transparent);
+  opacity: 0.3;
+}
+
+.hud-panel:hover {
+  border-color: rgba(92, 224, 216, 0.25);
+  box-shadow: 0 0 40px rgba(92, 224, 216, 0.04);
+}
+
+/* ——— Orbital Ring Decorators ——— */
+.orbital-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--hud-border);
+  pointer-events: none;
+}
+
+/* ——— Floating Action Buttons ——— */
+.nexus-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: transparent;
+  color: var(--nexus-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 1px solid var(--hud-border);
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nexus-btn:hover {
+  background: rgba(92, 224, 216, 0.08);
+  border-color: var(--nexus-cyan);
+  box-shadow: 0 0 20px rgba(92, 224, 216, 0.1);
+}
+
+.nexus-btn-solid {
+  composes: nexus-btn;
+  background: var(--nexus-cyan);
+  color: var(--void);
+  border-color: var(--nexus-cyan);
+  font-weight: 700;
+}
+
+.nexus-btn-solid:hover {
+  background: #7beae3;
+  box-shadow: 0 0 30px rgba(92, 224, 216, 0.2);
+}
+
+/* ——— Skill Tags ——— */
+.skill-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--hud-border);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  background: rgba(92, 224, 216, 0.03);
+}
+
+/* ——— Star Field Particles ——— */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes float-orbital {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.3; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* ——— Responsive ——— */
+@media (max-width: 768px) {
+  .hud-panel { padding: 24px; border-radius: 12px; }
+}

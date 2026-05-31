@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Spotlight Canvas - Minimal Luxury */
+  --bg-color: #050505;
+  --bg-secondary: #0a0a0a;
+  
+  --text-primary: #f2f0eb;
+  --text-secondary: #a8a39c;
+  --text-tertiary: #5e5a55;
+  
+  /* Warm Stone Beige Accent System */
+  --accent: #d8d2c4;
+  --accent-muted: rgba(216, 210, 196, 0.08);
+  
+  --border: rgba(216, 210, 196, 0.06);
+  
+  /* Typography */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, sans-serif;
+  
+  /* Layout constraints */
+  --container-width: 1400px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(216, 210, 196, 0.015) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(216, 210, 196, 0.01) 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+/* Lenis smooth scrolling base */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+::selection {
+  background: var(--accent);
+  color: var(--bg-color);
+}
+
+/* Editorial Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.display-xl {
+  font-size: clamp(4rem, 12vw, 9rem);
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+}
+
+.display-lg {
+  font-size: clamp(3rem, 8vw, 6rem);
+  letter-spacing: -0.01em;
+}
+
+.display-md {
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.sans-label {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.body-lg {
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+.body-md {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+/* Structural Layouts */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 5vw;
+}
+
+section {
+  padding: 12vh 0;
+  position: relative;
+  border-top: 1px solid var(--border);
+}
+
+section#hero {
+  border-top: none;
+}
+
+/* Asymmetrical Row */
+.asym-row {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 5vw;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .asym-row {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+.sticky-col {
+  position: sticky;
+  top: 120px;
+}
+
+/* Creative Storytelling Blocks */
+.story-block {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--border);
+  transition: opacity 0.3s ease;
+}
+
+.story-block:last-child {
+  border-bottom: none;
+}
+
+/* Spotlight Buttons */
+.spotlight-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 32px;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.spotlight-btn::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--accent);
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: -1;
+}
+
+.spotlight-btn:hover {
+  color: var(--bg-color);
+  border-color: var(--accent);
+}
+
+.spotlight-btn:hover::before {
+  transform: translateY(0);
+}
+
+/* Floating Elements */
+.pill-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.02);
+}
+
+.image-canvas {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

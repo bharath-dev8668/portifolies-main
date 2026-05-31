@@ -1,0 +1,190 @@
+{
+  "basics": {
+    "name": "Evelyn Sterling",
+    "label": "Chief Technology Officer",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop",
+    "email": "evelyn@sterling.dev",
+    "phone": "+1 (555) 019-8273",
+    "url": "https://sterling.dev",
+    "summary": "Visionary technical leader with 15+ years of experience scaling engineering organizations and architecting high-availability distributed systems. Passionate about fostering engineering excellence and driving business value through robust, scalable, and innovative technology solutions.",
+    "location": {
+      "address": "100 Innovation Way",
+      "postalCode": "94105",
+      "city": "San Francisco",
+      "countryCode": "US",
+      "region": "CA"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "evelynsterling",
+        "url": "https://linkedin.com/in/evelynsterling"
+      },
+      {
+        "network": "GitHub",
+        "username": "esterling",
+        "url": "https://github.com/esterling"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Nexus Technologies",
+      "position": "Chief Technology Officer",
+      "url": "https://nexus.tech",
+      "startDate": "2019-03-01",
+      "endDate": "Present",
+      "summary": "Lead a global engineering organization of 150+ engineers. Directed the architectural transition from legacy monoliths to a highly scalable event-driven microservices architecture.",
+      "highlights": [
+        "Reduced infrastructure costs by 40% while handling 300% traffic growth.",
+        "Implemented standardized CI/CD pipelines, cutting deployment times from days to minutes.",
+        "Fostered a culture of psychological safety and continuous learning."
+      ]
+    },
+    {
+      "company": "Quantum Dynamics",
+      "position": "VP of Engineering",
+      "url": "https://quantumdynamics.io",
+      "startDate": "2014-06-01",
+      "endDate": "2019-02-28",
+      "summary": "Scaled the engineering team from 20 to 80 members. Oversaw the development of the core proprietary analytics engine.",
+      "highlights": [
+        "Successfully delivered the flagship product 2 months ahead of schedule.",
+        "Established technical career ladders and mentoring programs."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Women Who Code",
+      "position": "Mentor & Chapter Lead",
+      "url": "https://womenwhocode.com",
+      "startDate": "2016-01-01",
+      "endDate": "Present",
+      "summary": "Mentoring early-career female engineers and organizing monthly technical workshops.",
+      "highlights": [
+        "Grew local chapter membership by 200% over 3 years."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "url": "https://stanford.edu",
+      "area": "Computer Science",
+      "studyType": "Master of Science",
+      "startDate": "2008-09-01",
+      "endDate": "2010-06-01",
+      "score": "3.9 GPA",
+      "courses": [
+        "Distributed Systems",
+        "Machine Learning"
+      ]
+    },
+    {
+      "institution": "University of California, Berkeley",
+      "url": "https://berkeley.edu",
+      "area": "Electrical Engineering and Computer Sciences",
+      "studyType": "Bachelor of Science",
+      "startDate": "2004-09-01",
+      "endDate": "2008-05-01",
+      "score": "3.8 GPA",
+      "courses": []
+    }
+  ],
+  "awards": [
+    {
+      "title": "Top 50 Women in Tech",
+      "date": "2022-11-01",
+      "awarder": "Tech Innovators Magazine",
+      "summary": "Recognized for outstanding leadership and technical contributions to the industry."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Certified Solutions Architect - Professional",
+      "date": "2020-05-15",
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Scaling Microservices for the Modern Web",
+      "publisher": "O'Reilly Media",
+      "releaseDate": "2021-08-10",
+      "url": "https://oreilly.com",
+      "summary": "A comprehensive guide to architectural patterns for high-scale distributed systems."
+    }
+  ],
+  "skills": [
+    {
+      "name": "System Architecture",
+      "level": "Master",
+      "keywords": [
+        "Microservices",
+        "Event-Driven",
+        "Cloud Native"
+      ]
+    },
+    {
+      "name": "Engineering Leadership",
+      "level": "Master",
+      "keywords": [
+        "Team Building",
+        "Agile",
+        "Mentorship"
+      ]
+    },
+    {
+      "name": "Cloud Platforms",
+      "level": "Advanced",
+      "keywords": [
+        "AWS",
+        "GCP",
+        "Kubernetes"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Professional working proficiency"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Mountaineering",
+      "keywords": [
+        "Alpinism",
+        "Rock Climbing"
+      ]
+    },
+    {
+      "name": "Photography",
+      "keywords": [
+        "Landscape",
+        "Astrophotography"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Global Data Mesh",
+      "description": "Architected and deployed a company-wide data mesh, decentralizing data ownership and enabling real-time analytics across 50+ product teams.",
+      "highlights": [
+        "Reduced data warehouse query latency by 60%."
+      ],
+      "keywords": [
+        "Data Engineering",
+        "Kafka",
+        "Snowflake"
+      ],
+      "url": "https://github.com/esterling/data-mesh-patterns"
+    }
+  ]
+}
